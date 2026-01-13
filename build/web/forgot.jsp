@@ -1,0 +1,129 @@
+<%-- 
+    Document   : forgot
+    Created on : 6 Jan 2026, 7:34:16 pm
+    Author     : gamed
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Forgot Password</title>
+        <link rel="stylesheet" href="forgot.css">
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body{
+                height: 100vh;
+                background: linear-gradient(135deg, #34495e, #2c3e50);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .container{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+            }
+
+            .forgot-box{
+                background: #ffffff;
+                width: 360px;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            }
+
+            .forgot-box h2{
+                text-align: center;
+                margin-bottom: 10px;
+                color: #2c3e50;
+            }
+
+            .subtitle{
+                text-align: center;
+                font-size: 14px;
+                margin-bottom: 25px;
+                color: #666;
+            }
+
+            label{
+                font-size: 14px;
+                color: #333;
+            }
+
+            input{
+                width: 100%;
+                padding: 10px;
+                margin: 8px 0 15px 0;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            button{
+                width: 100%;
+                padding: 10px;
+                background-color: #34495e;
+                border: none;
+                color: white;
+                font-size: 16px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            button:hover{
+                background-color: #2c3e50;
+            }
+
+            .back-login{
+                text-align: center;
+                margin-top: 15px;
+                font-size: 14px;
+                color: #555;
+            }
+
+            .login-link{
+                color: #3498db;
+                text-decoration: none;   /* NO underline */
+                font-weight: 600;
+            }
+
+            .login-link:hover{
+                color: #21618c;
+                text-decoration: none;
+            }
+
+        </style>
+    </head>
+    <body>
+
+        <div class="container">
+            <div class="forgot-box">
+                <h2>Forgot Password</h2>
+                <p class="subtitle">
+                    Enter your registered phone number or username
+                </p>
+
+                <form>
+                    <label>Username / Phone Number</label>
+                    <input type="text" placeholder="Enter username" required>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <p class="back-login">
+                    Remember your password?
+                    <a href="index.html" class="login-link">Login</a>
+                </p>
+            </div>
+        </div>
+
+    </body>
+</html>
